@@ -1,0 +1,10 @@
+com\sakila\manager\FilmManager.class
+com\sakila\manager\BaseManager.class
+com\sakila\core\IDataManager.class
+com\sakila\model\Film.class
+com\sakila\SakilaApp.class
+com\sakila\model\Language.class
+com\sakila\core\Entity.class
+com\sakila\manager\LanguageManager.class
+com\sakila\util\DatabaseManager.class
+com\sakila\controller\FilmController.class
